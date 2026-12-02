@@ -15,16 +15,20 @@ An end-to-end Machine Learning and NLP project that classifies clinical trial br
 ## 📊 Dashboard Features
 1. **🎯 Real-Time Disease Prediction:** Enter clinical summary text to generate the predicted medical category and a probability distribution bar chart.
 2. **📊 Clinical EDA:**
-   - Class imbalance distribution and IQR word count boxplots.
-   - Interactive marginal box histogram.
-   - Category-wise lexical diversity metrics table.
-   - Dynamic 2-word medical bigram extraction using CountVectorizer.
+   * Class imbalance distribution and IQR word count boxplots.
+   * Interactive marginal box histogram.
+   * Category-wise lexical diversity metrics table.
+   * Dynamic 2-word medical bigram extraction using `CountVectorizer`.
 
 ---
 
-## ⚙️ Installation & Local Setup
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/](https://github.com/)<CHITRADEVI-MM>/clinical-trial-nlp-classification.git
-   cd clinical-trial-nlp-classification
+## 📁 Repository Structure
+```text
+├── Clinical_Trial_Disease_Category_Classification.ipynb                   # Google Colab notebook (Validation, EDA, NLP & Training)
+├── app.py                                                                 # Streamlit web application (Prediction & EDA tabs)
+├── cleaned_clinical_data.csv                                              # Preprocessed dataset (60,337 clinical records)
+├── clinical_model_lr.pkl                                                  # Trained balanced Logistic Regression model
+├── tfidf_vectorizer.pkl                                                   # Fitted TF-IDF vectorizer (10k features, 1-2 n-grams)
+├── label_encoder.pkl                                                      # Fitted LabelEncoder for the 8 disease classes
+├── requirements.txt                                                       # Project dependencies
+└── README.md                                                              # Project documentation
